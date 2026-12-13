@@ -1,6 +1,6 @@
 # MyGamesDiary
 
-[Abrir demonstração na Netlify](https://stupendous-bonbon-75b8ce.netlify.app/)
+[Abrir demonstração na Netlify](https://mygamesdiary-jaciel.netlify.app/)
 
 A versão da Netlify usa dados fictícios de exemplo e salva os registros no navegador de quem a acessa.
 
