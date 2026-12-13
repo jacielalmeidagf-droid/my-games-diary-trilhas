@@ -1,0 +1,31 @@
+{
+  "name": "my-games-diary",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:demo": "vite --mode demo",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "build:demo": "npm run check && vite build --mode demo",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "7.0.15",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hook-form": "7.93.0",
+    "react-router-dom": "7.18.7",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "8.4.2"
+  }
+}
